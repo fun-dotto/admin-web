@@ -7,7 +7,7 @@
       "dependencies": {
         "@bufbuild/protobuf": "2.17.0",
         "@connectrpc/connect": "2.4.0",
-        "@connectrpc/connect-node": "2.3.0",
+        "@connectrpc/connect-node": "2.4.0",
         "@tailwindcss/vite": "4.3.5",
         "@tanstack/react-devtools": "0.10.15",
         "@tanstack/react-router": "1.171.0",
@@ -121,7 +121,7 @@
 
     "@connectrpc/connect": ["@connectrpc/connect@2.4.0", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0" } }, "sha512-Ta/h9usgJ0HIY77QjbDQvclu/m7amLJKEKoNulrvF5e6ocxClQXpy6byeSOWwcodSFi6a4CSSz3Edup4FcOEQg=="],
 
-    "@connectrpc/connect-node": ["@connectrpc/connect-node@2.3.0", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0", "@connectrpc/connect": "2.3.0" } }, "sha512-kcQgV4GqFIESsl0MOHInC9/wNYU4aJDvG1OfGR5Lq6/l0gqycSGqEk+fixXGcUtPLc8vJBgS4V1nTmWlh4o9gw=="],
+    "@connectrpc/connect-node": ["@connectrpc/connect-node@2.4.0", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0", "@connectrpc/connect": "2.4.0" } }, "sha512-7GstiGpPTWg9gDavFx8KhyhVuVQhyOALTVwk7cI84zV9CsMmLLTIxzOtoVkkcKY36hPRHE/kUIzRGfYeAyfONA=="],
 
     "@emnapi/core": ["@emnapi/core@1.11.0", "https://npm.flatt.tech/@emnapi/core/-/core-1.11.0.tgz", { "dependencies": { "@emnapi/wasi-threads": "1.2.2", "tslib": "^2.4.0" } }, "sha512-l9Oo58x0HOP5znGzVhYW9U3e5wVuA4LAZU2AGezTmkhO1CgQRFDhDg4nneHsu/t3WniXg9QrG2nIXL/ZS8ln8Q=="],
 
