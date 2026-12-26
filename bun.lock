@@ -6,7 +6,7 @@
       "name": "dotto-admin-web",
       "dependencies": {
         "@bufbuild/protobuf": "2.17.0",
-        "@connectrpc/connect": "2.4.1",
+        "@connectrpc/connect": "2.4.2",
         "@connectrpc/connect-node": "2.4.1",
         "@tailwindcss/vite": "4.3.5",
         "@tanstack/react-devtools": "0.10.17",
@@ -119,7 +119,7 @@
 
     "@chromatic-com/storybook": ["@chromatic-com/storybook@5.6.1", "", { "dependencies": { "@neoconfetti/react": "^1.0.0", "chromatic": "^18.12.1", "jsonfile": "^6.1.0", "strip-ansi": "^7.1.0" }, "peerDependencies": { "storybook": "^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0" } }, "sha512-5MspKOlhebkAqpPLdqGm9SdOeg0icyv96mVq8CtjpqCqKmVV5o+WTxidcSyXcgN6UKSxYqEF2V8fDy9mUu1F7A=="],
 
-    "@connectrpc/connect": ["@connectrpc/connect@2.4.1", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0" } }, "sha512-Ks663P4Zr4+VEkiw5MNW0egdpZ7u6XBN2SIeWilzQr83/wgoxc4N2tILJhFdj7HH4i3XfrTZwvkK9OTiiuk7RA=="],
+    "@connectrpc/connect": ["@connectrpc/connect@2.4.2", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0" } }, "sha512-ohZcxVOCxUsBfb7j6odZFsJivykWRkqCQLv76tOlBp+3ni35SRiIqLcFZoUjB1NmzHLzuYNE5lzx5Q2Jg0QEqg=="],
 
     "@connectrpc/connect-node": ["@connectrpc/connect-node@2.4.1", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0", "@connectrpc/connect": "2.4.1" } }, "sha512-5fq5fnDwO/MK5geNMqPm3pGw3Ayumz6mBqkucqAhSV9rxC2ZMvQOXLLl3jRAikGW3juZl3HV2ll1UXCaTRklWA=="],
 
